@@ -1,14 +1,12 @@
 <h1 align="center">Hello, I'm Natan da Luz Cândido!</h1>
 
-<h3 align="center">Software Developer</h3>
-
-</p>
+<h3 align="center">Full Stack Software Developer</h3>
 
 ## About Me 
 
-I am a software developer focused on **backend development**, specializing in **PHP and Laravel**. I have practical experience building web applications, REST APIs, relational database modeling, and business rule implementation. My day-to-day work involves MVC architecture, authentication and authorization, data validation, and backend-to-frontend integration. On the frontend, I work with React, JavaScript, HTML5, and CSS3.
+I am a **Full Stack Software Developer** focused on building web applications using **PHP, Laravel, React, and MySQL**. I have practical experience developing frontend and backend solutions, REST APIs, relational database modeling, and business rule implementation. My work involves MVC architecture, authentication and authorization, data validation, and system integration.
 
-I am currently pursuing a **Bachelor's degree in Information Systems** and continue deepening my knowledge of application architecture, APIs, databases, testing, and software engineering best practices.
+I am currently pursuing a **Bachelor's degree in Information Systems** and continue deepening my knowledge of application architecture, APIs, databases, software testing, and software engineering best practices.
 
 
 ## My Technologies 🛠️
