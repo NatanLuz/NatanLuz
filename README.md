@@ -1,6 +1,6 @@
 <h1 align="center">Hi ! I'm Natan da Luz Cândido</h1>
 
-<h3 align="center">Full Stack Software Developer</h3>
+<h3 align="center">Fullstack Software Developer</h3>
 
 ## About Me 
 
