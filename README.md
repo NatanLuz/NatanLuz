@@ -1,4 +1,4 @@
-<h1 align="center">Hi ! I'm Natan da Luz Cândido</h1>
+<h1 align="center">Hi, I'm Natan da Luz Cândido</h1>
 
 <h3 align="center">Fullstack Software Developer</h3>
 
@@ -32,25 +32,19 @@ I am currently pursuing a **Bachelor's degree in Information Systems** and conti
 
 ## Featured projects
 
-### Meu Saldo Certo 💰
+### [Meu Saldo Certo](https://github.com/NatanLuz/meu-saldo-certo)
 
-Personal financial management system developed with **Laravel and MySQL**.
+A personal finance app built with Laravel and MySQL. It helps people see where their money goes, monitor category budgets, and export the same transactions they filtered in the app.
 
-- Authentication and access control
-- Relational database modeling
-- Business rule implementation
+### [PetSystem V3](https://github.com/NatanLuz/Petsystemv3)
 
-🔗 [View repository](https://github.com/NatanLuz/meu-saldo-certo)
+A real freelance project for a pet shop and veterinary clinic. It connects appointments, visits, and billing records, while the Laravel API keeps clinical notes and financial details scoped by role.
 
-### PetSystem V3 🐾
+### [EscalaSimples](https://github.com/NatanLuz/EscalaSimples)
 
-Pet shop management and scheduling system used in a **real operation** as a freelance project.
+A web MVP in development for building monthly staff schedules. Managers can assign shift patterns and days off, then make one-off changes without rewriting the regular schedule.
 
-- Client and service management
-- Appointment scheduling
-- Business rules applied to day-to-day operations
-
-🔗 [View repository](https://github.com/NatanLuz/Petsystemv3)
+[View my portfolio](https://portfolionatan.vercel.app/)
 
 ## GitHub Stats
 
