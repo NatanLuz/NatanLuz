@@ -1,67 +1,30 @@
-<h1 align="center">Hi ! I'm Natan da Luz Cândido</h1>
+# Natan da Luz Cândido
 
-<h3 align="center">Full Stack Software Developer</h3>
+**Desenvolvedor Full Stack · PHP, Laravel, React e MySQL**  
+Santa Catarina, Brasil · [Portfólio](https://portfolionatan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/natandaluz/) · [E-mail](mailto:natandaluz01@gmail.com)
 
-## About Me 
+Desenvolvo aplicações web para clientes desde 2025 e curso Sistemas de Informação na UNESC. Gosto de trabalhar com regras de negócio, APIs REST e testes. Já trabalhei com suporte e conferência de estoque e hoje também atuo no setor financeiro.
 
-I am a **Full Stack Software Developer** focused on building web applications using **PHP, Laravel, React, and MySQL**. I have practical experience developing frontend and backend solutions, REST APIs, relational database modeling, and business rule implementation. My work involves MVC architecture, authentication and authorization, data validation, and system integration.
+Busco oportunidades de desenvolvimento back-end ou full stack em Criciúma e região ou em equipes remotas no Brasil.
 
-I am currently pursuing a **Bachelor's degree in Information Systems** and continue deepening my knowledge of application architecture, APIs, databases, software testing, and software engineering best practices.
+## Projetos selecionados
 
+### [PetSystem V3](https://github.com/NatanLuz/Petsystemv3) · Projeto para cliente
+Sistema para agendar consultas e registrar atendimentos em pet shops e clínicas veterinárias. A API Laravel controla o acesso de recepcionistas, veterinários e administradores. A interface usa React.
 
-## My Technologies 🛠️
+[Ver telas](https://github.com/NatanLuz/Petsystemv3#screenshots) · [Explorar a API](https://github.com/NatanLuz/Petsystemv3/blob/main/backend/routes/api.php)
 
-**Backend**
+### [Meu Saldo Certo](https://github.com/NatanLuz/meu-saldo-certo) · Projeto autoral
+Aplicação de finanças pessoais para acompanhar gastos, definir limites por categoria e comparar meses. Uso Laravel Policies para limitar o acesso às transações de cada conta e PHPUnit para testar essas regras.
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+[Ver política de acesso](https://github.com/NatanLuz/meu-saldo-certo/blob/main/app/Policies/TransactionPolicy.php) · [Ver testes automatizados](https://github.com/NatanLuz/meu-saldo-certo/actions)
 
-**Frontend**
+### [EscalaSimples](https://github.com/NatanLuz/EscalaSimples) · Em desenvolvimento
+Sistema de escalas e folgas com Laravel, React e Inertia.js. A importação de colaboradores por CSV permite conferir os dados e identificar inconsistências antes de confirmar o cadastro.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### [Corte Azul T.E.A.](https://projeto-corte-azul-tea.vercel.app/) · Site publicado
+Desenvolvi e mantenho o site de um profissional que atende crianças autistas em Viamão, RS. O site apresenta os serviços e orienta as famílias antes do atendimento.
 
-**Tools**
+## Automação
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-## Featured projects
-
-### Meu Saldo Certo 💰
-
-Personal financial management system developed with **Laravel and MySQL**.
-
-- Authentication and access control
-- Relational database modeling
-- Business rule implementation
-
-🔗 [View repository](https://github.com/NatanLuz/meu-saldo-certo)
-
-### PetSystem V3 🐾
-
-Pet shop management and scheduling system used in a **real operation** as a freelance project.
-
-- Client and service management
-- Appointment scheduling
-- Business rules applied to day-to-day operations
-
-🔗 [View repository](https://github.com/NatanLuz/Petsystemv3)
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NatanLuz&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&background=1C1917&ring=0891B2&fire=0891B2&currStreakLabel=0891B2" height="180" alt="GitHub streak" />
-</p>
-
-## Let's connect?
-
-I am open to opportunities and new connections. You can find me here:
-
-- 📧 **Email:** [natandaluz01@gmail.com](mailto:natandaluz01@gmail.com)
-
-- 💼 **LinkedIn:** [linkedin.com/in/natandaluz](https://www.linkedin.com/in/natandaluz/)
+No [projeto de integração entre Botpress e n8n](https://github.com/NatanLuz/chatbot-webhook-integration-botpress-n8n), simulei o atendimento de um provedor de internet usando webhooks. Meu próximo foco de estudo é usar Python para conferir dados de planilhas e relatórios.
