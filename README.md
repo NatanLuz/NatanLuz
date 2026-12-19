@@ -3,9 +3,9 @@
 **Desenvolvedor Full Stack · PHP, Laravel, React e MySQL**  
 Santa Catarina, Brasil · [Portfólio](https://portfolionatan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/natandaluz/) · [E-mail](mailto:natandaluz01@gmail.com)
 
-Desenvolvo aplicações web para clientes desde 2025 e curso Sistemas de Informação na UNESC. Gosto de trabalhar com regras de negócio, APIs REST e testes. Já trabalhei com suporte e conferência de estoque e hoje também atuo no setor financeiro.
+Desenvolvo softwares para clientes desde 2025 e curso Sistemas de Informação na UNESC. Gosto de trabalhar com regras de negócio, APIs REST e testes. Já trabalhei com suporte e conferência de estoque e hoje também atuo no setor financeiro.
 
-Busco oportunidades de desenvolvimento back-end ou full stack em Criciúma e região ou em equipes remotas no Brasil.
+Busco oportunidades de desenvolvimento back-end ou fullstack em Criciúma e região ou em equipes remotas no Brasil.
 
 ## Projetos selecionados
 
