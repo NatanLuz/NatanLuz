@@ -1,6 +1,6 @@
 # Natan da Luz Cândido
 
-**Desenvolvedor Full Stack · PHP, Laravel, React e MySQL**  
+**Desenvolvedor Fullstack · PHP, Laravel, React e MySQL**  
 Santa Catarina, Brasil · [Portfólio](https://portfolionatan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/natandaluz/) · [E-mail](mailto:natandaluz01@gmail.com)
 
 Desenvolvo softwares para clientes desde 2025 e curso Sistemas de Informação na UNESC. Gosto de trabalhar com regras de negócio, APIs REST e testes. Já trabalhei com suporte e conferência de estoque e hoje também atuo no setor financeiro.
