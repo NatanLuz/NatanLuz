@@ -1,10 +1,10 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Natan da Luz Cândido
+Hi ! My name is Natan da Luz Cândido
 =============================================================================================================================================
 
 Fullstack Software Developer
 ----------------------------
 
-Full Stack Software Developer with experience in PHP, Laravel, React, MySQL, and Python. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
+Fullstack Software Developer with experience in PHP, Laravel, React, MySQL, and Python. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
 
 Currently pursuing a Bachelor's degree in Information Systems, working on software engineering projects and deepening my knowledge of artificial intelligence, with a focus on AI Agents, Large Language Models (LLMs), and their integration into software systems.
 
