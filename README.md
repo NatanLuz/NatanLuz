@@ -2,7 +2,7 @@
 
 <h3 align="center">Fullstack Software Developer</h3>
 
-## About Me 
+## About Me:
 
 I am a **Full Stack Software Developer** focused on building web applications using **PHP, Laravel, React, and MySQL**. I have practical experience developing frontend and backend solutions, REST APIs, relational database modeling, and business rule implementation. My work involves MVC architecture, authentication and authorization, data validation, and system integration.
 
