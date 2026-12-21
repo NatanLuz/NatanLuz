@@ -1,7 +1,7 @@
 Hi, I'm Natan da Luz Cândido
 =============================================================================================================================================
 
-Fullstack Software Developer
+Full Stack Software Developer
 ----------------------------
 
 Fullstack Software Developer with experience in PHP, Laravel, React, MySQL, and Python. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
