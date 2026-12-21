@@ -1,4 +1,4 @@
-Hi ! My name is Natan da Luz Cândido
+Hi, I'm Natan da Luz Cândido
 =============================================================================================================================================
 
 Fullstack Software Developer
