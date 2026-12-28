@@ -1,9 +1,8 @@
-
 # Hi I'm Natan da Luz Cândido ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
 ## Backend Software Developer
 
-Backend Software Developer with experience in PHP, Laravel, React, MySQL, and Python. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
+Backend Software Developer with experience in Python, FastAPI, React, PostgreSQL, and Docker. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
 
 Currently pursuing a Bachelor's degree in Information Systems, working on software engineering projects and deepening my knowledge of artificial intelligence, with a focus on AI Agents, Large Language Models (LLMs), and their integration into software systems.
 
@@ -16,23 +15,20 @@ Currently pursuing a Bachelor's degree in Information Systems, working on softwa
 ### Tech Stack
 
 <p align="left">
-  <a href="https://www.php.net/">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" />
-  </a>
-  <a href="https://laravel.com/">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" alt="Laravel" title="Laravel" width="36" height="36" />
+  <a href="https://www.python.org/">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" />
   </a>
   <a href="https://react.dev/">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" />
   </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" />
+  <a href="https://fastapi.tiangolo.com/">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="FastAPI" title="FastAPI" width="36" height="36" />
   </a>
-  <a href="https://www.python.org/">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" />
+  <a href="https://www.docker.com/">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" />
   </a>
-  <a href="https://git-scm.com/">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" />
+  <a href="https://www.postgresql.org/">
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />
   </a>
 </p>
 
