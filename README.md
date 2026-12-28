@@ -2,7 +2,7 @@
 
 ## Backend Software Developer
 
-Backend Software Developer with experience in Python, FastAPI, React, PostgreSQL, and Docker. I build end-to-end software solutions encompassing frontend and backend development, REST APIs, system integration, business logic, automation, and automated testing.
+Backend Software Developer with experience in Python, FastAPI, React, PostgreSQL, and Docker. I build end-to-end software solutions encompassing frontend and backend development, APIs, system integration, business logic, automation, and automated testing.
 
 Currently pursuing a Bachelor's degree in Information Systems, working on software engineering projects and deepening my knowledge of artificial intelligence, with a focus on AI Agents, Large Language Models (LLMs), and their integration into software systems.
 
